@@ -14,7 +14,7 @@
 - Building simple websites & interactive UI components  
 
 📫 Reach me at: sakshi960q@gmail.com 
-🌟 Open to Internship Opportunities## Hi there 👋
+🌟 Open to Internship Opportunities.
 
 <!--
 **mehrasakshi15/mehrasakshi15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
